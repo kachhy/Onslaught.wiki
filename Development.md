@@ -1,11 +1,9 @@
-# Development
+# Board Representation
 
-## Board Representation
+## Attack Generation
 
-### Attack Generation
+# Move Generation
 
-## Move Generation
+# Search
 
-## Search
-
-## Evaluation
+# Evaluation
