@@ -12,4 +12,8 @@ Attack generation is done via magic bitboards. We precompute attack tables at en
 
 We use an [alpha-beta](https://www.chessprogramming.org/Alpha-Beta) [Negamax](https://www.chessprogramming.org/Negamax) framework for search.
 
+## Transposition Table
+
+We employ statically-sized transposition table to memoize evaluated positions. The table itself is a 3-way associative container, with each slot consisting of 3 entries. Our cache replacement strategy is based on the depth of calculation for the entry and it's last visit time, penalizing entries that were visited longer ago than others, and the weakest entry is replaced. The current cache size is 16MB, however it will become resizable once UCI is fully implemented.
+
 # Evaluation
