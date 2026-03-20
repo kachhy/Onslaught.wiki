@@ -51,6 +51,7 @@ We apply special evaluation rules to the various chess pieces
 ### Bishops
 * Bishop pair
 * Bad bishop
+* Bishop blocking pawn push penalty
 * Bishop color control
 
 ### Rooks
@@ -58,6 +59,7 @@ We apply special evaluation rules to the various chess pieces
 * Rook on semi-open/open file
 
 ### Queen
+* Queen relative pin penalty
 
 ### King safety
 * King pawn shield
