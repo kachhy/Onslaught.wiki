@@ -41,6 +41,7 @@ We apply special evaluation rules to the various chess pieces
 * Pawn phalanx
 * Doubled pawns
 * Pawn control
+* Backwards pawns
 * Pawn protection
 * Passed pawns
 
@@ -51,6 +52,7 @@ We apply special evaluation rules to the various chess pieces
 ### Bishops
 * Bishop pair
 * Bad bishop
+* Trapped bishop (by opponent pieces)
 * Bishop blocking pawn push penalty
 * Bishop color control
 
