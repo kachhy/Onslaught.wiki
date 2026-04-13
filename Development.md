@@ -64,8 +64,6 @@ We apply special evaluation rules to the various chess pieces
 * Queen relative pin penalty
 
 ### King safety
-* King zone
-* Weak king zone squares
 * Castling rights & castling positioning in middlegame
 * King pawn shield
 * Pawn storm threat
