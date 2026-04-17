@@ -19,6 +19,7 @@ We employ statically-sized transposition table to memoize evaluated positions. T
 ## Other Improvements
 * Null Move Pruning
 * Late Move Reductions
+* History Bonus
 * Reverse Futility Pruning
 * Razoring
 * Internal Iterative Reductions
